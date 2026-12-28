@@ -5,7 +5,7 @@
         Wedding of</h3>
     <h1 data-aos-offset="-200" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="400" class="font-utama"
         style="font-size: 3rem">
-        Bella & Adam</h1>
+        Serly & Guntur</h1>
     <h4 data-aos-offset="-200" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="500" class="font-utama p-3">
         29.03.2026</h4>
     <div data-aos-offset="-200" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="600" id="content"

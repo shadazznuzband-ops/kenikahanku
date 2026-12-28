@@ -1,5 +1,5 @@
 @extends('layouts.main')
-@section('title', 'Bella & Adam')
+@section('title', 'Serly & Guntur')
 
 <link href="{{ asset('assets/css/invitation-fullpic.css') }}" rel="stylesheet" type="text/css" />
 <style>

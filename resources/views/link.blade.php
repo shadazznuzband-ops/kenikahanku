@@ -4,7 +4,7 @@
 @section('content')
     <section class="section">
         <div class="section-header">
-            <h4 class="page__heading">Link Undangan Bella & Adam</h4>
+            <h4 class="page__heading">Link Undangan Serly & Guntur</h4>
         </div>
         <div class="section-body">
             <div class="row">
