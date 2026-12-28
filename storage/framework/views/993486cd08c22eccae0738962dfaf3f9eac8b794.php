@@ -44,6 +44,10 @@
                                             onclick="copyHasilGenerate(this)">
                                             <i class="fas fa-clipboard"></i> Copy Teks
                                         </button>
+                                        <a href="https://wa.me/" class="btn btn-success btn-sm" target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i class="fab fa-whatsapp"></i> Buka Whatsapp
+                                        </a>
                                     </div>
                                 </div>
                             </div>

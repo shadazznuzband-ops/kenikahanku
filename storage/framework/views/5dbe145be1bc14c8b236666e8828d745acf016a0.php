@@ -11,14 +11,16 @@
                         <a href="<?php echo e(asset('image/foto1.jpg')); ?>" class="glightbox" data-gallery="wedding-gallery"
                             data-type="image">
                             <img src="<?php echo e(asset('image/foto1.jpg')); ?>" class="img-fluid rounded shadow-sm"
-                                alt="Gallery Image 1" style="object-fit: cover; height: 250px; width: 100%;">
+                                alt="Gallery Image 1"
+                                style="object-fit: cover; height: 250px; width: 100%; object-position: 50% 25%;">
                         </a>
                     </div>
                     <div class="col-sm-4 p-2" data-aos="fade" data-aos-duration="1500" data-aos-delay="200">
                         <a href="<?php echo e(asset('image/foto2.jpg')); ?>" class="glightbox" data-gallery="wedding-gallery"
                             data-type="image">
                             <img src="<?php echo e(asset('image/foto2.jpg')); ?>" class="img-fluid rounded shadow-sm"
-                                alt="Gallery Image 2" style="object-fit: cover; height: 250px; width: 100%;">
+                                alt="Gallery Image 2"
+                                style="object-fit: cover; height: 250px; width: 100%; object-position: 50% 25%;">
                         </a>
                     </div>
                     <div class="col-sm-4 p-2" data-aos="fade" data-aos-duration="1500" data-aos-delay="400">
@@ -41,14 +43,16 @@
                         <a href="<?php echo e(asset('image/foto5.jpg')); ?>" class="glightbox" data-gallery="wedding-gallery"
                             data-type="image">
                             <img src="<?php echo e(asset('image/foto5.jpg')); ?>" class="img-fluid rounded shadow-sm"
-                                alt="Gallery Image 5" style="object-fit: cover; height: 250px; width: 100%;">
+                                alt="Gallery Image 5"
+                                style="object-fit: cover; height: 250px; width: 100%; object-position: 50% 25%;">
                         </a>
                     </div>
                     <div class="col-sm-4 p-2" data-aos="fade" data-aos-duration="1500" data-aos-delay="600">
                         <a href="<?php echo e(asset('image/foto6.jpg')); ?>" class="glightbox" data-gallery="wedding-gallery"
                             data-type="image">
                             <img src="<?php echo e(asset('image/foto6.jpg')); ?>" class="img-fluid rounded shadow-sm"
-                                alt="Gallery Image 6" style="object-fit: cover; height: 250px; width: 100%;">
+                                alt="Gallery Image 6"
+                                style="object-fit: cover; height: 250px; width: 100%; object-position: 50% 25%;">
                         </a>
                     </div>
                     
