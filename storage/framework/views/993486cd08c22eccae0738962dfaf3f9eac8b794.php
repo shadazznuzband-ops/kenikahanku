@@ -4,7 +4,7 @@
 <?php $__env->startSection('content'); ?>
     <section class="section">
         <div class="section-header">
-            <h4 class="page__heading">Link Undangan Bella & Adam</h4>
+            <h4 class="page__heading">Link Undangan Serly & Guntur</h4>
         </div>
         <div class="section-body">
             <div class="row">
@@ -26,6 +26,27 @@
                     </div>
                     <div class="card">
                         <div class="card-body">
+                            <div class="generatelink row mb-4">
+                                <div class="col-lg-12">
+                                    <label for="inputNamaPenerima" class="font-weight-bold">Generate Teks Undangan</label>
+                                    <div class="input-group mb-2">
+                                        <input type="text" id="inputNamaPenerima" class="form-control"
+                                            placeholder="Masukkan nama penerima undangan...">
+                                        <div class="input-group-append">
+                                            <button class="btn btn-primary" type="button" onclick="generatePreview()">
+                                                <i class="fas fa-magic"></i> Generate
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div id="hasilGenerateWrapper" class="d-none">
+                                        <textarea id="hasilTeksUndangan" class="form-control mb-2" rows="10" style="height: 150px;" readonly></textarea>
+                                        <button class="btn btn-success btn-sm" type="button"
+                                            onclick="copyHasilGenerate(this)">
+                                            <i class="fas fa-clipboard"></i> Copy Teks
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
                             <div class="row">
                                 <div class="col-lg-12 mb-4">
                                     <a class="btn btn-primary" data-toggle="collapse" href="#tableKawal"
@@ -266,7 +287,7 @@ Terima kasih banyak atas perhatiannya.
 Wassalamu'alaikum Wr. Wb
 
 Kami yang berbahagia
-*Bella & Adam*`;
+*Serly & Guntur*`;
         }
 
         function copyUndangan(button, nama) {
@@ -276,6 +297,31 @@ Kami yang berbahagia
             const text = generateText(nama);
 
             navigator.clipboard.writeText(text);
+        }
+
+        function generatePreview() {
+            const nama = document.getElementById('inputNamaPenerima').value.trim();
+            if (!nama) {
+                alert('Silakan masukkan nama penerima undangan terlebih dahulu.');
+                document.getElementById('inputNamaPenerima').focus();
+                return;
+            }
+            document.getElementById('hasilTeksUndangan').value = generateText(nama);
+            document.getElementById('hasilGenerateWrapper').classList.remove('d-none');
+        }
+
+        function copyHasilGenerate(button) {
+            const textarea = document.getElementById('hasilTeksUndangan');
+            if (!textarea.value) return;
+
+            navigator.clipboard.writeText(textarea.value);
+            const icon = button.querySelector('i');
+            icon.classList.remove('fa-clipboard');
+            icon.classList.add('fa-check');
+            setTimeout(function() {
+                icon.classList.remove('fa-check');
+                icon.classList.add('fa-clipboard');
+            }, 2000);
         }
 
         function openWA(nohp, nama) {

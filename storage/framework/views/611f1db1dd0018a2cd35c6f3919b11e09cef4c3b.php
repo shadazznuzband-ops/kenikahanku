@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Bella & Adam'); ?>
+<?php $__env->startSection('title', 'Serly & Guntur'); ?>
 
 <link href="<?php echo e(asset('assets/css/invitation-fullpic.css')); ?>" rel="stylesheet" type="text/css" />
 <style>
@@ -157,7 +157,7 @@
                 hour = minute * 60,
                 day = hour * 24;
 
-            let acara = "Januari 1, 2027 10:00:00",
+            let acara = "Januari 3, 2027 10:00:00",
                 countDown = new Date(acara).getTime(),
                 x = setInterval(function() {
 
