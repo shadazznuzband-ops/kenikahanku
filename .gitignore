@@ -9,5 +9,4 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 /.idea
-public/mix-manifest.json
-storage/framework/views/
+/public/mix-manifest.json
