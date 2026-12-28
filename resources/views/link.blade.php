@@ -32,7 +32,7 @@
                                         role="button">Guntur</a>
                                 </div>
                             </div>
-                            <div class="collapse" id="tableKawal">
+                            <div id="tableKawal">
                                 <table class="table table-sm">
                                     <thead>
                                         <tr>
@@ -49,9 +49,177 @@
 
                                         <tr>
                                             <th scope="row">{{ $no++ }}</th>
-                                            <td>Rifki dan Kesendiriannya</td>
+                                            <td>Chopperfix Team</td>
                                             <td><button class="btn btn-primary btn-sm"
-                                                    onclick="copyUndangan(this, 'Rifki dan Kesendiriannya')"><i
+                                                    onclick="copyUndangan(this, 'Chopperfix Team')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>BSP dan Appleland Full Team</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'BSP dan Appleland Full Team')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Grup TKJ 1</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Grup TKJ 1')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Kania</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Kania')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Okta</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Okta')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Nipple Gang</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Nipple Gang')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Trisca dan Partner</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Trisca dan Partner')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Tia dan Suami</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Tia dan Suami')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Azmi dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Azmi dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Tomy dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Tomy dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Tarom dan Partner</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Tarom dan Partner')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Evan dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Evan dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Adit dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Adit dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Doni dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Doni dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Bapak Muhid dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Bapak Muhid dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Dony dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Dony dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Aghis dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Aghis dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Ence Ricky dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Ence Ricky dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Ka Dea dan Suami</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Ka Dea dan Suami')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Irfan dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Irfan dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Edo dan Partner</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Edo dan Partner')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Risky dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Risky dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Obi dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Obi dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>David dan Istri</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'David dan Istri')"><i
+                                                        class="fas fa-clipboard"></i></button></td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">{{ $no++ }}</th>
+                                            <td>Endi</td>
+                                            <td><button class="btn btn-primary btn-sm"
+                                                    onclick="copyUndangan(this, 'Endi')"><i
                                                         class="fas fa-clipboard"></i></button></td>
                                         </tr>
                                     </tbody>
@@ -87,7 +255,7 @@ Serly & Guntur
 
 Berikut link undangan kami, untuk info lengkap dari acara bisa kunjungi :
 
-https://kenikahanku-production.up.railway.app/${encodeURIComponent(nama)}
+https://kenikahanku.up.railway.app/${encodeURIComponent(nama)}
 
 Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan untuk hadir dan memberikan doa restu.
 
@@ -98,7 +266,7 @@ Terima kasih banyak atas perhatiannya.
 Wassalamu'alaikum Wr. Wb
 
 Kami yang berbahagia
-*Bella & Adam*`;
+*Serly & Guntur*`;
         }
 
         function copyUndangan(button, nama) {
